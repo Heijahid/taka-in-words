@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taka in Words – টাকার অংক কথায়</title>
+<meta name="description" content="Convert any taka amount to words in Bangla and English (lakh/crore system). Useful for cheques, vouchers and bills.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>টাকার অংক কথায় · Taka in Words</h1>
+  <p>Cheque, voucher, bill-এর জন্য Bangla ও English-এ amount in words</p>
+</header>
+<main>
+  <div class="card">
+    <label for="amt">Amount (টাকা): English বা বাংলা digit দুটোই চলবে</label>
+    <input id="amt" inputmode="decimal" placeholder="যেমন 1234567.50" autocomplete="off">
+    <div class="row" id="examples" style="margin-top:10px"></div>
+    <div class="err" id="err"></div>
+  </div>
+  <div class="card" id="results" hidden>
+    <div class="out"><b>বাংলায়</b><div id="o-bn"></div><button class="ghost small" data-copy="o-bn">Copy</button></div>
+    <div class="out"><b>In English</b><div id="o-en"></div><button class="ghost small" data-copy="o-en">Copy</button></div>
+    <div class="out"><b>অংকে</b><div id="o-dbn"></div><button class="ghost small" data-copy="o-dbn">Copy</button></div>
+    <div class="out"><b>In figures</b><div id="o-den"></div><button class="ghost small" data-copy="o-den">Copy</button></div>
+  </div>
+  <p style="color:#5b6678;font-size:.85rem">Lakh-crore system (12,34,567)। বানান ও format আপনার প্রতিষ্ঠান/ব্যাংকের নিয়মের সাথে মিলিয়ে নিন।</p>
+</main>
+<footer>Open source · MIT License</footer>
+<script src="script.js"></script>
+</body>
+</html>
